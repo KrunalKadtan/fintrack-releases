@@ -62,6 +62,17 @@ Fintrack is intentionally **manual-first and privacy-respecting**:
 
 ---
 
+## Troubleshooting & FAQ
+
+### Why does the first load or login take 30–60 seconds?
+The backend runs on Render's free tier, which puts the server to sleep after **15 minutes of inactivity**. When you open the app after an idle period, the first request wakes the server back up (usually **30–60 seconds**). Once awake, everything responds immediately.
+
+### "App not installed" or update blocked?
+- Make sure Android's **Install unknown apps** permission is enabled for your browser/files app (and for **Fintrack** when using the in-app updater).
+- If you previously installed a different debug/EAS build with a different signing key, uninstall it first before installing the signed GitHub Release APK.
+
+---
+
 ## Feedback & Bug Reports
 
 Found a bug or have a feature suggestion? Open an issue in **[Issues](https://github.com/KrunalKadtan/fintrack-releases/issues)** with:
