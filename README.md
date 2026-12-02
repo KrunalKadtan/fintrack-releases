@@ -53,19 +53,10 @@ Fintrack is intentionally **manual-first and privacy-respecting**:
 
 ---
 
-## Tech Stack (Under the Hood)
-
-- **Mobile:** React Native, Expo, React Navigation, Zustand, Expo SecureStore
-- **Backend:** Node.js, Express, Prisma ORM, PostgreSQL
-- **Auth & Security:** JWT with refresh-token rotation & reuse detection, Helmet, rate limiting
-- **Infrastructure & CI/CD:** Render, Neon PostgreSQL, GitHub Actions (signed ARM APK builds + EAS OTA updates)
-
----
-
 ## Troubleshooting & FAQ
 
-### Why does the first load or login take 30–60 seconds?
-The backend runs on Render's free tier, which puts the server to sleep after **15 minutes of inactivity**. When you open the app after an idle period, the first request wakes the server back up (usually **30–60 seconds**). Once awake, everything responds immediately.
+### Why does the first load take 30–60 seconds?
+The cloud server goes into sleep mode after periods of inactivity. When you open the app after an idle gap, the first request wakes it back up (usually **30–60 seconds**), after which subsequent actions respond immediately.
 
 ### "App not installed" or update blocked?
 - Make sure Android's **Install unknown apps** permission is enabled for your browser/files app (and for **Fintrack** when using the in-app updater).
